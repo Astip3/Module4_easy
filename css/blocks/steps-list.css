@@ -9,7 +9,7 @@
 
 .steps-list__item {
     width: 400px;
-    text-align: center; 
+    text-align: center;
 }
 
 .steps-list__count {
@@ -25,15 +25,15 @@
 }
 
 .steps-list__count--medium {
-    padding: 9px 37px;
+    width: 96px;
 }
 
 .steps-list__count--large {
-    padding: 9px 52px;
+    width: 128px;
 }
 
 .steps-list__title {
-    font-weight: 700px;
+    font-weight: 700;
     font-size: 20px;
     line-height: 24px;
     color: #1E222E;
